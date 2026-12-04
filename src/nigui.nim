@@ -1201,7 +1201,7 @@ var
 # ----------------------------------------------------------------------------------------
 
 proc raiseError(msg: string) =
-  raise newException(Exception, msg)
+  raise newException(CatchableError, msg)
 
 proc defaultExceptionHandler() =
   let msg = getCurrentExceptionMsg() & "\p\p" & getStackTrace()
